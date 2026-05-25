@@ -65,3 +65,31 @@ The goal of this project is to reduce customer waiting time and improve supermar
 ## Author
 
 Karthikeya
+
+## Technologies Used
+
+---
+
+## Project Screenshots
+
+### Login Page
+
+![Login Page](assets/login.png)
+
+---
+
+### Main Dashboard
+
+![Dashboard](assets/dashboard.png)
+
+---
+
+### Analytics Dashboard
+
+![Analytics](assets/analytics.png)
+
+---
+
+### Queue Analysis Graph
+
+![Graph](assets/graph.png)
